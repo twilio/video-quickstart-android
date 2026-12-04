@@ -14,7 +14,7 @@ buildscript {
             'retrofit'           : '2.3.0',
             'okhttp'             : '3.6.0',
             'ion'                : '2.1.8',
-            'videoAndroid'       : '7.10.+',
+            'videoAndroid'       : '7.11.+',
             'audioSwitch'        : '1.2.5'
     ]
 
